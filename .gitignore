@@ -24,3 +24,6 @@ Thumbs.db
 dist/build/
 build/
 *.egg-info/
+
+BACKEND_URL=
+https://bedtime-story-api-qt01.onrender.com
